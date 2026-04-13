@@ -11,7 +11,7 @@ packages = [{include = "htmlslacker"}]
 python = "^3.11"
 
 [tool.poetry.group.dev.dependencies]
-pytest = "^8.1.1"
+pytest = ">=8.1.1,<10.0.0"
 
 [build-system]
 requires = ["poetry-core"]
